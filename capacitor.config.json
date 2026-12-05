@@ -1,0 +1,6 @@
+{
+  "appId": "com.horuslens.app",
+  "appName": "حوريس لينز",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
